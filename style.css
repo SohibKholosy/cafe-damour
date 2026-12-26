@@ -41,3 +41,7 @@ h1,.detail h1{font-size:clamp(39px,11vw,54px)}
 .pointer{transform-origin:50% 51.5%}
 .guide-photo figcaption small{display:block;margin-top:4px;color:#ddcec7;font-weight:400;font-size:11px}
 @media(min-width:650px){.home-hero{padding:26px 30px;min-height:230px}.hero-art{min-height:210px}}
+.brand .wordmark{display:block;width:clamp(130px,44vw,194px);height:auto;filter:brightness(1.12);mix-blend-mode:multiply}
+.home-hero h1{font:italic 400 clamp(24px,7.35vw,43px)/1.03 Georgia,"Times New Roman",serif;letter-spacing:-.025em;max-width:5.5em;margin:0;text-wrap:balance}
+.home-hero h1:after{content:"";display:block;width:1em;height:1px;background:#94685c;margin:.42em auto .36em}
+.home-hero p{font:400 clamp(14px,3.85vw,19px)/1.2 Georgia,"Times New Roman",serif;max-width:9em;margin:0;text-wrap:balance}
