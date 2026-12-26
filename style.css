@@ -17,3 +17,10 @@ h1,.detail h1{font-size:clamp(39px,11vw,54px)}
 .detail-title .heart{flex-shrink:0}
 .detail>.primary{margin-top:16px}
 .brand{touch-action:manipulation;user-select:none;-webkit-user-select:none}#notice{text-align:left;max-height:85dvh;padding:20px}#notice details{border-bottom:1px solid var(--line);padding:14px 0}#notice summary{cursor:pointer;font-weight:700}#notice details p{margin:10px 0}#notice h2{font-size:22px}
+.guide-photo{margin:14px auto;max-width:355px;border-radius:20px;background:#332b29;color:white;overflow:hidden;text-align:center}
+.panel-image{position:relative;aspect-ratio:268/233;background:url(assets/panel.png) 53.28% 37.63%/191.045% auto no-repeat}
+.panel-image:before,.pointer:after{content:"";position:absolute;top:24%;left:48.4%;width:3.2%;height:10%;background:#171616}
+.pointer{position:absolute;inset:0;transform-origin:50% 45.5%}
+.pointer:after{background:#ff793b;box-shadow:0 0 5px #ff9751;border:1px solid white;border-radius:8px;height:9%}
+.press{position:absolute;left:37%;width:26%;top:77%;height:19%;border:3px solid #ffccbd;border-radius:9px;box-shadow:0 0 7px #ffae90}
+.press.strong{left:8%;width:22%}.guide-photo figcaption{padding:12px;font-weight:700}
